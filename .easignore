@@ -1,0 +1,59 @@
+# .easignore
+
+# Node modules (will be installed by EAS)
+node_modules/
+
+# Expo local cache and settings
+.expo/
+web-build/
+
+# Build outputs
+dist/
+android/app/build/
+android/.gradle/
+ios/build/
+ios/Pods/
+
+# IDE/editor configs and OS files
+*.orig.*
+*.swp
+*.swo
+*.tmp
+*.log
+.DS_Store
+
+# Misc
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Documentation and local assets (optional, if not needed in app)
+docs/
+README.md
+LICENSE
+
+# Test files (if you have any)
+__tests__/
+*.spec.js
+*.test.js
+*.snap
+
+# Android/iOS native folders if you are not using custom native code
+# (If you use custom native code, do NOT exclude these)
+android/
+ios/
+
+# Prettier, npm, gitignore configs (optional)
+.prettierrc
+.npmrc
+.gitignore
+
+# Unused images/assets (optional, only if not referenced in code)
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+# *.svg
